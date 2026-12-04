@@ -103,3 +103,7 @@ Projects are plain files in `~/Library/Application Support/Inklings/Projects`, w
 Inklings only sends text when you ask the companion for something, and only to the companion you chose. Claude Code runs with its tools turned off, and Codex runs read-only. Both run in an empty folder of their own, without your plugins or hooks, and are told not to run commands or read files.
 
 The sample projects in these screenshots, including the novel *The Lighthouse Door* and its writing streak, were made up for this README. The companion's replies are real: the review is from Codex, and the rest are from Apple Intelligence.
+
+## Licence
+
+Inklings is released under the [MIT Licence](LICENSE).
