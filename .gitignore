@@ -1,0 +1,21 @@
+# Build output
+.build/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcuserdatad/
+
+# Development notes and agent artifacts never ship
+.forge/
+.agents/
+.planning/
+.claude/
+.100x/
+verify/
+docs/
+*.md
+!README.md
+
+# macOS
+.DS_Store
