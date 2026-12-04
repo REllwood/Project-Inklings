@@ -79,7 +79,6 @@ Settings shows which companions are ready. Turn on **Coach only** if you want fe
 
 1. Download `Inklings.zip` from the [latest release](https://github.com/REllwood/Project-Inklings/releases/latest).
 2. Unzip it and drag Inklings into your Applications folder.
-3. Inklings is not notarised by Apple yet, so macOS blocks it the first time you open it. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
 
 Inklings needs a Mac with Apple silicon and macOS 26 or later.
 
